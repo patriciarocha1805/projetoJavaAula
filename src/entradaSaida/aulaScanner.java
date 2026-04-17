@@ -1,0 +1,20 @@
+package entradaSaida;
+
+import java.util.Scanner;
+
+public class aulaScanner {
+
+	public static void main(String[] args) {
+
+		Scanner leia = new Scanner(System.in);
+		
+		String nome;
+		System.out.println("Digite o seu nome: ");
+		nome = leia.nextLine();
+		
+		System.out.println("Bom dia, " + nome + "!");
+	
+		
+	}
+
+}
